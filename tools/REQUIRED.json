@@ -1,0 +1,118 @@
+{
+  "local": [
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouBlue-dark.zip",
+      "payload": "f5aba73c2c138be012a5ac895004d208fd712890fc53d26e7899a98d598cb12d",
+      "sha256": "44a0ccaa2b2c9213f8c819923e43f20d4a1af73f530cc65dd23788f598503318"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouBlue-light.zip",
+      "payload": "7ca1386a9fdfde2be606553e72005392284a2685d8d98476c60457b297b529a1",
+      "sha256": "2f5ead92d2b2628e846de3a564449bf5caf0562f1b390a05a9312b3208d514bb"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouCoffeeOrange-dark.zip",
+      "payload": "c89b2985456db521c1bc143e7f0d0b679d56d2a26e4fae6160c75a1bb360932d",
+      "sha256": "048467dd6666b588b8180826bb00d9d080567716a33a4a8813c5fa43ca85d086"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouCoffeeOrange-light.zip",
+      "payload": "dcfc090c453968fc7a29f38fc1f9a156757bd9cef7eea331843274c08f63b253",
+      "sha256": "bbf2201737dca4ae398c77d1cb54ecc46e9b9f053b1041731a1e15ccfaaf3ffd"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouGreen-dark.zip",
+      "payload": "0d379181ad66d910c99edd54b48ad080dc3abeea9ca38acae768750733da8389",
+      "sha256": "f16a1a5afb0a268f0e1f8adf4188348faec76bb22394d757c910faa7974f85fe"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouGreen-light.zip",
+      "payload": "c1df9b5c9486c2fe7426e35dfbe6b46f032fc8268cbacc7d08205dc7f11722f5",
+      "sha256": "22b56a53e7f98534855fceb3d45dbdaf5f8399c63b465af80b08cbf70edc19eb"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouPink-dark.zip",
+      "payload": "ebbb582837b08e648d7182355e6ef1d29e166574959d5466c165519397db080a",
+      "sha256": "7a2f2cac99b5bb32a2bbd940cbeb704011fc866e87b74b0984bab5a694f58ba1"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouPink-light.zip",
+      "payload": "8bca828a0fe718b0a37a12d3465fda5cc23f09bca5433f99f5a338b8e56d9d25",
+      "sha256": "88863358abca214375d6dbc8885865086ed25ee69b280696b5c80a719e34fd6f"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouPurple-dark.zip",
+      "payload": "f3be8355f8853e87649a7163ccf61906bda7bbb9b402bc2b800e5106f2abe854",
+      "sha256": "d4d1c8d6d9ae5cc556119b4c43ef4e935c67511c117482c8b37e585f1eae0776"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouPurple-light.zip",
+      "payload": "11284549ee66edfe6a8b9c7bf9987d3a210817ff53afb6b5bce11f84aa6cd878",
+      "sha256": "247ed223e166009bedd7460b84af5ef75bb45c6ec5ee3dcecf460db2a6cc4d50"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouRed-dark.zip",
+      "payload": "2ee75274df95c4baa46d48d3c220aa13e2ded0ec531a3094decbd09cadacdded",
+      "sha256": "3b23164bc06ecf5b7d9ec7a01321f08e7e0cf5d480b6ffb79d4f1b5ffb5ef201"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouRed-light.zip",
+      "payload": "fed6fa14882975681af281dcbbd269591546837038d97ac5a1c492ef69b87649",
+      "sha256": "aabaa7331c5b605a4fa716b04dee2391780102673b72605a660eff97c1f1dce4"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouTianqing-dark.zip",
+      "payload": "bcbbe669121922c4cb7c7354eaefdc28a8702ec4bdb7409dc8374e94c707c286",
+      "sha256": "d157f084972fb1db47a1f5482a9db5d8f5f21b6fd70ea21b6eadf38268854ba5"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouTianqing-light.zip",
+      "payload": "95141ce36908fd3b2fd99a5089e838f0ef43f05f13c2fb360cdfb5dd29c4598a",
+      "sha256": "a6d0f80353a320a87a3a8e938636b67d896dfde93cd41ae1c12761638faf02e9"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouYellow-dark.zip",
+      "payload": "767dc6fa65bba6460e5d6027cd117f54412bb3190c644781852b7b771cfc47e3",
+      "sha256": "8022d94d032af99d560a3e1b50f28bb7cafca9de521a638ca7cc8c1a8564bfae"
+    },
+    {
+      "level": 9,
+      "method": 8,
+      "name": "assets/xperia-ime/OYouYellow-light.zip",
+      "payload": "2e7860af8979bef7d3f9f33fd7cb0e96b96bf48a8ea0886595426938ce5b2cd0",
+      "sha256": "859a0fa2a28b8d708bac5c4157ed886ad4971cb3ef06b63cd346e2dc3d5d497d"
+    }
+  ],
+  "name": "XperiaEnhancements-0.5.113.apk",
+  "sha256": "6c04a697f168d436947b197cca626e7d05c4524692330a98ac5952d3c82a8a79"
+}

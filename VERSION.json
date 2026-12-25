@@ -1,0 +1,14 @@
+{
+  "android": 13,
+  "assets": {
+    "SHA256SUMS": "87527c86f67cc95debc1221b4df436662191ac2fc2d772ebd88dcc311216316a",
+    "Xperia-System-Enhancements-0.5.113-kit.zip": "5fa52ed11a9c9408137d7cfa25d5631120d8269422881661c8930bfa2a69a6a4",
+    "assemble.py": "6e7278939744e50ccfbd3313f876878d3c2e7a43c12499b1c8dcabcfc71c3d57"
+  },
+  "author": "MroSung",
+  "device": "XQ-BC72",
+  "firmware": "61.2.G.0.72A",
+  "package_id": "local.xperia.idleguard",
+  "project": "Xperia-System-Enhancements",
+  "version": "0.5.113"
+}
